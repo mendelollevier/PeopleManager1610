@@ -1,0 +1,22 @@
+﻿@model IList<Person>
+@{
+    ViewData["Title"] = "People Management";
+}
+
+<h1>People Management</h1>
+
+<table class="table table-striped">
+    <thead>
+    <tr>
+        <th>First name</th>
+        <th>Last name</th>
+        <th>Email</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var person in Model)
+    {
+        <partial name="PersonRowPartial" model="person"/>
+    }
+    </tbody>
+</table>
